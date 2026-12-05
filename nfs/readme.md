@@ -15,5 +15,17 @@ title: nfs csi driver readme
    helm install csi-driver-nfs csi-driver-nfs/csi-driver-nfs --namespace kube-system --version 4.12.0
    ```
 
+   ```{code-block} shell
+   :caption: cms
+
+   h upgrade --install csi-driver-nfs csi-driver-nfs/csi-driver-nfs -f cms.values.yaml
+   ```
+
+   ```{code-block} shell
+   :caption: thw
+
+   h upgrade --install csi-driver-nfs csi-driver-nfs/csi-driver-nfs -f thw.values.yaml
+   ```
+
 More information is available from the
 [related documentation](https://github.com/kubernetes-csi/csi-driver-nfs/tree/master/charts).
