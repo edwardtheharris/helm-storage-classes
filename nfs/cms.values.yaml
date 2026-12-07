@@ -1,0 +1,26 @@
+externalSnapshotter:
+  enabled: true
+controller:
+  runOnControlPlane: true
+  replicas: 1
+storageClasses:
+  - name: nfs-delete
+    annotations:
+      storageclass.kubernetes.io/is-default-class: "false"
+    parameters:
+      server: cms00b
+      share: /srv/nfs/cms
+    reclaimPolicy: Delete
+    volumeBindingMode: WaitForFirstConsumer
+    mountOptions:
+      - nfsvers=4.2
+  - name: nfs
+    annotations:
+      storageclass.kubernetes.io/is-default-class: "true"
+    parameters:
+      server: cms00b
+      share: /srv/nfs/cms
+    reclaimPolicy: Retain
+    volumeBindingMode: WaitForFirstConsumer
+    mountOptions:
+      - nfsvers=4.2
