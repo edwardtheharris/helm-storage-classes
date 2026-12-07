@@ -8,29 +8,19 @@ storageClasses:
     annotations:
       storageclass.kubernetes.io/is-default-class: "false"
     parameters:
-      server: thw00b
+      server: cms00b
       share: /srv/nfs/cms
     reclaimPolicy: Delete
     volumeBindingMode: WaitForFirstConsumer
     mountOptions:
-      - nfsvers=4.1
+      - nfsvers=4.2
   - name: nfs
     annotations:
       storageclass.kubernetes.io/is-default-class: "true"
     parameters:
-      server: thw00b
+      server: cms00b
       share: /srv/nfs/cms
     reclaimPolicy: Retain
     volumeBindingMode: WaitForFirstConsumer
     mountOptions:
-      - nfsvers=4.1
-  - name: media
-    annotations:
-      storageclass.kubernetes.io/is-default-class: "false"
-    parameters:
-      server: media01
-      share: /srv/media
-    reclaimPolicy: Retain
-    volumeBindingMode: WaitForFirstConsumer
-    mountOptions:
-      - nfsvers=4.1
+      - nfsvers=4.2

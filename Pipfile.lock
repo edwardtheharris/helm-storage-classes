@@ -36,11 +36,21 @@
         },
         "certifi": {
             "hashes": [
+<<<<<<< HEAD
                 "sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd",
                 "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+=======
+                "sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae",
+                "sha256:42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b"
+>>>>>>> 16d43476b2dd28bbd5be30a6e056db169ec6b634
             ],
+            "index": "pypi",
             "markers": "python_version >= '3.7'",
+<<<<<<< HEAD
             "version": "==2026.10.23"
+=======
+            "version": "==2026.10.19"
+>>>>>>> 16d43476b2dd28bbd5be30a6e056db169ec6b634
         },
         "cfgv": {
             "hashes": [
@@ -83,12 +93,12 @@
         },
         "gitpython": {
             "hashes": [
-                "sha256:bd70c5ec05cd2b797423e7eb312147d2458d3cca92085888fba2213f85905537",
-                "sha256:fb92310af6844d96adc95ca066ed2e617c00e1dbd146a326626c81e72e18cc2e"
+                "sha256:0f1229ec5c057bdabdeeda8bda4f17bda679ab33dbccc00f24e6a480553c8613",
+                "sha256:d66b0832aa8755c1a84892937282df0befb16c97e5a64aeebd68be9c5e323f53"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==3.2.0"
+            "version": "==3.2.1"
         },
         "identify": {
             "hashes": [
@@ -264,11 +274,21 @@
         },
         "setuptools": {
             "hashes": [
+<<<<<<< HEAD
                 "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
                 "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+=======
+                "sha256:23657205b63d4d31395ab917815247f694aafad28cd21316bf5fd45a51048ea0",
+                "sha256:5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"
+>>>>>>> 16d43476b2dd28bbd5be30a6e056db169ec6b634
             ],
+            "index": "pypi",
             "markers": "python_version >= '3.10'",
+<<<<<<< HEAD
             "version": "==84.2.1"
+=======
+            "version": "==84.1.0"
+>>>>>>> 16d43476b2dd28bbd5be30a6e056db169ec6b634
         },
         "smmap": {
             "hashes": [
