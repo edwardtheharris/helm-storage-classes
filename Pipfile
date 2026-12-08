@@ -12,6 +12,7 @@ python-redis = "*"
 redis = "*"
 version-query = "*"
 myst-parser = {extras = ["linkify"], version = "*"}
+sphinx-book-theme = "*"
 
 [dev-packages]
 myst-parser = {extras = ["linkify"], version = "*"}
