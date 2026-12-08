@@ -7,46 +7,46 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 """
+
 # pylint: disable=invalid-name,redefined-builtin
 
-author = 'Xander Harris'
-autoyaml_root = '.'
+author = "Xander Harris"
+autoyaml_root = "."
 autoyaml_doc_delimiter = "###"
 autoyaml_comment = "#"
 aotoyaml_safe_loader = False
-copyright = '2024, Xander Harris'
+copyright = "2024, Xander Harris"
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 exclude_patterns = [
-    '_build',
-    'Thumbs.db',
-    '.DS_Store',
-    '.venv/*',
-    '.tmp/*',
-    '.pytest_cache/*',
-    '**/NOTES.txt',
-    'resources/templates/NOTES.txt',
+    "_build",
+    "Thumbs.db",
+    ".DS_Store",
+    ".venv/*",
+    ".tmp/*",
+    ".pytest_cache/*",
+    "**/NOTES.txt",
+    "resources/templates/NOTES.txt",
 ]
 
 extensions = [
-    'myst_parser',
-    'sphinx_design',
-    'sphinx.ext.autodoc',
-    'sphinx.ext.autosummary',
-    'sphinx.ext.githubpages',
-    'sphinx.ext.intersphinx',
-    'sphinxcontrib.autoyaml',
+    "myst_parser",
+    "sphinx_design",
+    "sphinx.ext.autodoc",
+    "sphinx.ext.autosummary",
+    "sphinx.ext.githubpages",
+    "sphinx.ext.intersphinx",
 ]
 
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
-html_logo = '_static/img/StorageClasses.png'
-html_favicon = '_static/img/StorageClasses.png'
-html_static_path = ['_static']
-html_theme = 'sphinx_book_theme'
+html_logo = "_static/img/StorageClasses.png"
+html_favicon = "_static/img/StorageClasses.png"
+html_static_path = ["_static"]
+html_theme = "sphinx_book_theme"
 html_theme_options = {
     "icon_links": [
         {
@@ -63,17 +63,17 @@ html_theme_options = {
             "name": "GitHub Pages",
             "url": "https://edwardtheharris.github.io/helm-storage-classes/index.html",
             "icon": "_static/githubpages.png",
-            "type": "local"
+            "type": "local",
         },
         {
             "name": "Helm",
             "url": "https://helm.sh",
             "icon": "_static/helm.png",
-            "type": "local"
-        }
-   ]
+            "type": "local",
+        },
+    ]
 }
-myst_dmath_double_inline=True
+myst_dmath_double_inline = True
 myst_enable_extensions = [
     "amsmath",
     "attrs_block",
@@ -92,15 +92,15 @@ myst_enable_extensions = [
     "tasklist",
 ]
 myst_title_to_header = True
-project = 'StorageClasses'
+project = "StorageClasses"
 rst_epilog = """
 .. sectionauthor:: Xander Harris <xandertheharris@gmail.com>
 """
-release = '0.0.1'
-show_authors=True
+release = "0.0.1"
+show_authors = True
 source_suffix = {
-    '.md': 'markdown',
-    '.rst': 'restructuredtext',
-    '.txt': 'markdown',
+    ".md": "markdown",
+    ".rst": "restructuredtext",
+    ".txt": "markdown",
 }
-templates_path = ['_templates']
+templates_path = ["_templates"]
